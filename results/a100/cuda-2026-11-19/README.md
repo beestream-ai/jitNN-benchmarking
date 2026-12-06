@@ -15,7 +15,8 @@ The GPU head-to-head of jitNN against PyTorch and ONNX Runtime, `scripts/gpu_fin
 - `final.txt`: every timed row of the three interleaved rounds (framework order rotated per round),
   with the peak GPU memory of each run (`[mem] <run> <peak MB> <idle MB>`).
 - `summary.txt`: per row and precision, the median over the rounds of each framework's host-to-host
-  time, first-call time and peak memory, and jitNN's ratio to the faster of PyTorch and ONNX Runtime.
+  time, first-call time and peak memory, and jitNN's speedup over the faster of PyTorch and ONNX Runtime
+  (above 1 means jitNN is faster).
 - `logs/`: the output of each run.
 
 This ONNX Runtime build fails with CUDA error 700 (illegal memory access) in its CUDA-graph replay on

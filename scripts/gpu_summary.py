@@ -13,8 +13,8 @@
 # limitations under the License.
 """Summarises gpu_final.sh: per row and precision, the median over rounds of each framework's host-to-host
 time, its first-call time and peak GPU memory in round 1 (every cache empty; for PyTorch and ONNX Runtime,
-the first line of the row in final.txt), and jitNN's ratio to the faster of PyTorch and ONNX Runtime and
-to the fastest of all. Peak memory is the run's peak minus the idle device memory before it. jitNN's time
+the first line of the row in final.txt), and jitNN's speedup over the faster of PyTorch and ONNX Runtime and
+over the fastest of all (their time over jitNN's: above 1 means jitNN is faster). Peak memory is the run's peak minus the idle device memory before it. jitNN's time
 is its best configuration's median.
 
   python gpu_summary.py <out dir>/final.txt [summary.json]"""
@@ -65,7 +65,7 @@ for p in ['fp32','tf32','fp16']:
             if x is None: cells.append(' '*24); continue
             mm=jmem.get((mo,p)) if f=='jitNN' else fmem(f,mo,p)
             cells.append(f"{x:7.2f} [{setup.get((mo,p,f),0):4.1f}] {{{mm}}}".ljust(24))
-        print(f"{mo:14s} "+' '.join(cells)+f" {row['jitNN']/bp:5.2f}x {row['jitNN']/ba:5.2f}x {best[(mo,p)][2]} n={len(inf[(mo,p,'jitNN')])}")
+        print(f"{mo:14s} "+' '.join(cells)+f" {bp/row['jitNN']:5.2f}x {ba/row['jitNN']:5.2f}x {best[(mo,p)][2]} n={len(inf[(mo,p,'jitNN')])}")
         res[f"{mo}|{p}"]={**row,'jcfg':best[(mo,p)][2],'setup':{f:setup.get((mo,p,f)) for f in row},'mem':{f:(jmem.get((mo,p)) if f=='jitNN' else fmem(f,mo,p)) for f in row}}
 if len(sys.argv) > 2:
     json.dump(res, open(sys.argv[2], 'w'), indent=1)
