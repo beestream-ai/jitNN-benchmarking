@@ -541,6 +541,10 @@ Against PyTorch and ONNX Runtime (the A100 run of 2026-11-19):
   small batch (ResNet-50 b1 0.55x, BERT-base b1 0.67x). TF32 is PyTorch's default for
   convolutions, so it is what a user comparing defaults sees first.
 - **ResNet-50 in FP16** runs at 0.73-0.83x: jitNN's convolutions trail cuDNN's.
+- **cuDNN kernel choice.** jitNN times three of cuDNN's candidate kernels per convolution shape.
+  `-Djitnn.native.cudnnFusedConv=all` times every one: ResNet-50 TF32 inference on the A100 goes
+  from 0.77x to 0.83x of PyTorch at batch 32 and from 1.03x to 1.06x at batch 128 (TornadoVM
+  8.2.0), but the first call of each batch size takes 4.6-12.4 s instead of 0.5 s.
 - **Strict FP32 inference** runs at 0.81-0.93x, except ResNet-50 at batch 1, where jitNN leads (1.22x).
 - **Device memory on large CNN batches.** ResNet-50 at b128 holds 8.7-12.4 GB against 2.9-7.1 GB
   for ONNX Runtime.
