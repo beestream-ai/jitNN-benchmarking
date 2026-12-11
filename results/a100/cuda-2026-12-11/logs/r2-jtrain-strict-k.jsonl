@@ -1,0 +1,3 @@
+{"label":"","device":"0:0","workload":"resnet50_cifar_train_b32","profile":false,"step_ms":28.5372,"step_ms_p10":28.0093,"step_ms_p90":29.1465,"ops":{},"device_ms":0.0000}
+{"label":"","device":"0:0","workload":"gpt2_train_b8_s256","profile":false,"step_ms":132.9522,"step_ms_p10":132.5226,"step_ms_p90":133.5825,"ops":{},"device_ms":0.0000}
+{"label":"","device":"0:0","workload":"bert_train_b8_s128","profile":false,"step_ms":52.9474,"step_ms_p10":52.7102,"step_ms_p90":53.0916,"ops":{},"device_ms":0.0000}

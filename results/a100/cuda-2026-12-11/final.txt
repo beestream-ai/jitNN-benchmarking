@@ -1,0 +1,426 @@
+[mem] r1-jitnn-strict-resnet50_b1_fp32 1388 146
+r1 strict [inference] jitnn resnet50_b1_fp32             median    2.408 ms  p10    2.237  p90    2.731       415.3 samples/s  (first call 4891 ms)
+[mem] r1-jitnn-tf32-resnet50_b1_fp32 1578 146
+r1 tf32 [inference] jitnn resnet50_b1_fp32             median    1.843 ms  p10    1.712  p90    2.095       542.5 samples/s  (first call 2207 ms)
+[mem] r1-jitnn-fp16-resnet50_b1_fp16h 1460 146
+r1 fp16 [inference] jitnn resnet50_b1_fp16h            median    1.573 ms  p10    1.288  p90    1.858       635.5 samples/s  (first call 2343 ms)
+[mem] r1-jitnn-strict-resnet50_b32_fp32 3538 146
+r1 strict [inference] jitnn resnet50_b32_fp32            median   24.117 ms  p10   23.765  p90   24.358      1326.9 samples/s  (first call 5813 ms)
+[mem] r1-jitnn-tf32-resnet50_b32_fp32 3352 146
+r1 tf32 [inference] jitnn resnet50_b32_fp32            median   10.531 ms  p10   10.288  p90   10.855      3038.7 samples/s  (first call 2015 ms)
+[mem] r1-jitnn-fp16-resnet50_b32_fp16h 4312 146
+r1 fp16 [inference] jitnn resnet50_b32_fp16h           median    6.519 ms  p10    5.940  p90    6.952      4908.7 samples/s  (first call 2559 ms)
+[mem] r1-jitnn-strict-resnet50_b128_fp32 10162 146
+r1 strict [inference] jitnn resnet50_b128_fp32           median   82.550 ms  p10   82.128  p90   83.011      1550.6 samples/s  (first call 6178 ms)
+[mem] r1-jitnn-tf32-resnet50_b128_fp32 8890 146
+r1 tf32 [inference] jitnn resnet50_b128_fp32           median   30.273 ms  p10   30.026  p90   30.537      4228.2 samples/s  (first call 2284 ms)
+[mem] r1-jitnn-fp16-resnet50_b128_fp16h 12578 146
+r1 fp16 [inference] jitnn resnet50_b128_fp16h          median   18.386 ms  p10   17.746  p90   18.638      6962.0 samples/s  (first call 3093 ms)
+[mem] r1-jitnn-strict-bert_b1_s128_fp32 1086 146
+r1 strict [inference] jitnn bert_b1_s128_fp32            median    3.565 ms  p10    3.381  p90    3.958       280.5 samples/s  (first call 1565 ms)
+[mem] r1-jitnn-tf32-bert_b1_s128_fp32 1094 146
+r1 tf32 [inference] jitnn bert_b1_s128_fp32            median    2.178 ms  p10    1.854  p90    2.434       459.1 samples/s  (first call 2123 ms)
+[mem] r1-jitnn-fp16-bert_b1_s128_fp16h 1652 146
+r1 fp16 [inference] jitnn bert_b1_s128_fp16h           median    1.675 ms  p10    1.346  p90    1.969       596.9 samples/s  (first call 1891 ms)
+[mem] r1-jitnn-strict-bert_b32_s128_fp32 1214 146
+r1 strict [inference] jitnn bert_b32_s128_fp32           median   47.427 ms  p10   47.175  p90   47.738       674.7 samples/s  (first call 1597 ms)
+[mem] r1-jitnn-tf32-bert_b32_s128_fp32 1550 146
+r1 tf32 [inference] jitnn bert_b32_s128_fp32           median   12.475 ms  p10   12.281  p90   12.848      2565.1 samples/s  (first call 2315 ms)
+[mem] r1-jitnn-fp16-bert_b32_s128_fp16h 1844 146
+r1 fp16 [inference] jitnn bert_b32_s128_fp16h          median    6.054 ms  p10    5.900  p90    6.325      5285.7 samples/s  (first call 2267 ms)
+[mem] r1-jitnn-strict-bert_b8_s512_fp32 1216 146
+r1 strict [inference] jitnn bert_b8_s512_fp32            median   53.140 ms  p10   52.860  p90   53.505       150.5 samples/s  (first call 1727 ms)
+[mem] r1-jitnn-tf32-bert_b8_s512_fp32 1552 146
+r1 tf32 [inference] jitnn bert_b8_s512_fp32            median   14.503 ms  p10   14.287  p90   14.780       551.6 samples/s  (first call 2230 ms)
+[mem] r1-jitnn-fp16-bert_b8_s512_fp16h 1848 146
+r1 fp16 [inference] jitnn bert_b8_s512_fp16h           median    6.494 ms  p10    6.360  p90    6.830      1231.9 samples/s  (first call 2301 ms)
+[mem] r1-pytorch-compile-ro-resnet50-1-0-fp32 10046 146
+r1 [gsweep] pytorch compile-ro     resnet50_b1      fp32 host     4.417 ms (p10    4.405 p90    4.430)  dev     4.234 ms  err 2.1e-07  setup   12.7 s
+[mem] r1-ort-exh-graph-resnet50-1-0-fp32 960 146
+r1 [gsweep] ort     exh-graph      resnet50_b1      fp32 host     3.348 ms (p10    3.340 p90    3.355)  dev     3.240 ms  err 3.7e-07  setup    6.1 s
+[mem] r1-pytorch-compile-ro-resnet50-1-0-tf32 10006 146
+r1 [gsweep] pytorch compile-ro     resnet50_b1      tf32 host     1.773 ms (p10    1.765 p90    1.784)  dev     1.588 ms  err 2.1e-04  setup   12.3 s
+[mem] r1-ort-exh-graph-resnet50-1-0-tf32 960 146
+r1 [gsweep] ort     exh-graph      resnet50_b1      tf32 host     1.189 ms (p10    1.183 p90    1.195)  dev     1.093 ms  err 1.2e-04  setup    0.4 s
+[mem] r1-pytorch-compile-ro-resnet50-1-0-fp16 922 146
+r1 [gsweep] pytorch compile-ro     resnet50_b1      fp16 host     1.237 ms (p10    1.232 p90    1.246)  dev     1.088 ms  err 7.7e-04  setup   14.3 s
+[mem] r1-ort-exh-graph-resnet50-1-0-fp16 1010 146
+r1 [gsweep] ort     exh-graph      resnet50_b1      fp16 host     0.939 ms (p10    0.936 p90    0.952)  dev     0.876 ms  err 5.3e-04  setup    6.3 s
+[mem] r1-pytorch-compile-resnet50-32-0-fp32 6666 146
+r1 [gsweep] pytorch compile        resnet50_b32     fp32 host    20.004 ms (p10   19.981 p90   20.031)  dev    18.423 ms  err 2.1e-07  setup 1017.1 s
+[mem] r1-ort-exh-graph-resnet50-32-0-fp32 1808 146
+r1 [gsweep] ort     exh-graph      resnet50_b32     fp32 host    19.796 ms (p10   19.643 p90   19.946)  dev    18.449 ms  err 4.2e-07  setup    6.4 s
+[mem] r1-pytorch-compile-ro-resnet50-32-0-tf32 9392 146
+r1 [gsweep] pytorch compile-ro     resnet50_b32     tf32 host     8.173 ms (p10    8.155 p90    8.201)  dev     6.779 ms  err 3.3e-04  setup   13.7 s
+[mem] r1-ort-exh-graph-resnet50-32-0-tf32 1814 146
+r1 [gsweep] ort     exh-graph      resnet50_b32     tf32 host     9.630 ms (p10    9.586 p90    9.649)  dev     8.299 ms  err 3.5e-04  setup    0.4 s
+[mem] r1-pytorch-compile-resnet50-32-0-fp16 4134 146
+r1 [gsweep] pytorch compile        resnet50_b32     fp16 host     4.336 ms (p10    4.330 p90    4.354)  dev     3.553 ms  err 7.6e-04  setup   79.1 s
+[mem] r1-ort-exh-graph-resnet50-32-0-fp16 1440 146
+r1 [gsweep] ort     exh-graph      resnet50_b32     fp16 host     5.470 ms (p10    5.430 p90    5.478)  dev     4.807 ms  err 7.1e-04  setup    6.6 s
+[mem] r1-pytorch-compile-resnet50-128-0-fp32 8164 146
+r1 [gsweep] pytorch compile        resnet50_b128    fp32 host    70.906 ms (p10   70.730 p90   71.045)  dev    65.555 ms  err 2.6e-07  setup 1033.6 s
+[mem] r1-ort-exh-graph-resnet50-128-0-fp32 7206 146
+r1 [gsweep] ort     exh-graph      resnet50_b128    fp32 host    77.983 ms (p10   77.649 p90   78.222)  dev    73.211 ms  err 7.1e-07  setup    6.4 s
+[mem] r1-pytorch-compile-ro-resnet50-128-0-tf32 11838 146
+r1 [gsweep] pytorch compile-ro     resnet50_b128    tf32 host    30.410 ms (p10   30.275 p90   30.646)  dev    24.687 ms  err 3.5e-04  setup   14.1 s
+[mem] r1-ort-exh-graph-resnet50-128-0-tf32 5160 146
+r1 [gsweep] ort     exh-graph      resnet50_b128    tf32 host    35.153 ms (p10   34.951 p90   35.499)  dev    30.052 ms  err 3.6e-04  setup    0.5 s
+[mem] r1-pytorch-compile-resnet50-128-0-fp16 5362 146
+r1 [gsweep] pytorch compile        resnet50_b128    fp16 host    14.452 ms (p10   14.393 p90   14.566)  dev    11.760 ms  err 8.4e-04  setup   81.7 s
+[mem] r1-ort-exh-graph-resnet50-128-0-fp16 3094 146
+r1 [gsweep] ort     exh-graph      resnet50_b128    fp16 host    20.261 ms (p10   20.183 p90   20.365)  dev    17.983 ms  err 8.5e-04  setup    6.6 s
+[mem] r1-pytorch-compile-ro-bert-1-128-fp32 1212 146
+r1 [gsweep] pytorch compile-ro     bert_b1_s128     fp32 host     2.910 ms (p10    2.900 p90    2.920)  dev     2.779 ms  err 6.3e-07  setup    8.9 s
+[mem] r1-ort-opt-exh-bert-1-128-fp32 1588 146
+r1 [gsweep] fused ops {'EmbedLayerNormalization': 0, 'Attention': 0, 'MultiHeadAttention': 0, 'Gelu': 12, 'FastGelu': 0, 'BiasGelu': 0, 'GemmFastGelu': 0, 'LayerNormalization': 1, 'SimplifiedLayerNormalization': 0, 'SkipLayerNormalization': 24, 'SkipSimplifiedLayerNormalization': 0, 'RotaryEmbedding': 0, 'QOrderedAttention': 0, 'QOrderedGelu': 0, 'QOrderedLayerNormalization': 0, 'QOrderedMatMul': 0}
+r1 [gsweep] ort     opt-exh        bert_b1_s128     fp32 host     3.416 ms (p10    3.410 p90    3.425)  dev     3.305 ms  err 5.7e-07  setup   11.8 s
+[mem] r1-pytorch-compile-ro-bert-1-128-tf32 1172 146
+r1 [gsweep] pytorch compile-ro     bert_b1_s128     tf32 host     1.476 ms (p10    1.472 p90    1.487)  dev     1.351 ms  err 3.3e-04  setup    8.8 s
+[mem] r1-ort-opt-exh-bert-1-128-tf32 1578 146
+r1 [gsweep] ort     opt-exh        bert_b1_s128     tf32 host     2.316 ms (p10    2.295 p90    2.337)  dev     2.213 ms  err 3.3e-04  setup    0.7 s
+[mem] r1-pytorch-compile-bert-1-128-fp16 1634 146
+r1 [gsweep] pytorch compile        bert_b1_s128     fp16 host     1.306 ms (p10    1.302 p90    1.319)  dev     1.182 ms  err 2.3e-03  setup   23.2 s
+[mem] r1-ort-opt-exh-bert-1-128-fp16 1904 146
+r1 [gsweep] fused ops {'EmbedLayerNormalization': 0, 'Attention': 0, 'MultiHeadAttention': 0, 'Gelu': 12, 'FastGelu': 0, 'BiasGelu': 0, 'GemmFastGelu': 0, 'LayerNormalization': 1, 'SimplifiedLayerNormalization': 0, 'SkipLayerNormalization': 24, 'SkipSimplifiedLayerNormalization': 0, 'RotaryEmbedding': 0, 'QOrderedAttention': 0, 'QOrderedGelu': 0, 'QOrderedLayerNormalization': 0, 'QOrderedMatMul': 0}
+r1 [gsweep] ort     opt-exh        bert_b1_s128     fp16 host     2.303 ms (p10    2.279 p90    2.333)  dev     2.208 ms  err 2.6e-03  setup   10.2 s
+[mem] r1-pytorch-compile-ro-bert-32-128-fp32 1386 146
+r1 [gsweep] pytorch compile-ro     bert_b32_s128    fp32 host    45.798 ms (p10   45.381 p90   46.197)  dev    44.628 ms  err 1.1e-06  setup    9.5 s
+[mem] r1-ort-opt-exh-bert-32-128-fp32 2090 146
+r1 [gsweep] fused ops {'EmbedLayerNormalization': 0, 'Attention': 0, 'MultiHeadAttention': 0, 'Gelu': 12, 'FastGelu': 0, 'BiasGelu': 0, 'GemmFastGelu': 0, 'LayerNormalization': 1, 'SimplifiedLayerNormalization': 0, 'SkipLayerNormalization': 24, 'SkipSimplifiedLayerNormalization': 0, 'RotaryEmbedding': 0, 'QOrderedAttention': 0, 'QOrderedGelu': 0, 'QOrderedLayerNormalization': 0, 'QOrderedMatMul': 0}
+r1 [gsweep] ort     opt-exh        bert_b32_s128    fp32 host    49.998 ms (p10   49.668 p90   50.094)  dev    48.906 ms  err 1.2e-06  setup   11.7 s
+[mem] r1-pytorch-compile-bert-32-128-tf32 1392 146
+r1 [gsweep] pytorch compile        bert_b32_s128    tf32 host    11.053 ms (p10   10.921 p90   11.551)  dev    10.095 ms  err 9.0e-04  setup   41.4 s
+[mem] r1-ort-opt-exh-bert-32-128-tf32 2092 146
+r1 [gsweep] ort     opt-exh        bert_b32_s128    tf32 host    14.081 ms (p10   13.974 p90   14.103)  dev    13.277 ms  err 3.7e-04  setup    0.7 s
+[mem] r1-pytorch-compile-bert-32-128-fp16 1656 146
+r1 [gsweep] pytorch compile        bert_b32_s128    fp16 host     5.550 ms (p10    5.502 p90    5.662)  dev     5.153 ms  err 2.3e-03  setup   24.8 s
+[mem] r1-ort-opt-exh-bert-32-128-fp16 2154 146
+r1 [gsweep] fused ops {'EmbedLayerNormalization': 0, 'Attention': 0, 'MultiHeadAttention': 0, 'Gelu': 12, 'FastGelu': 0, 'BiasGelu': 0, 'GemmFastGelu': 0, 'LayerNormalization': 1, 'SimplifiedLayerNormalization': 0, 'SkipLayerNormalization': 24, 'SkipSimplifiedLayerNormalization': 0, 'RotaryEmbedding': 0, 'QOrderedAttention': 0, 'QOrderedGelu': 0, 'QOrderedLayerNormalization': 0, 'QOrderedMatMul': 0}
+r1 [gsweep] ort     opt-exh        bert_b32_s128    fp16 host     8.671 ms (p10    8.663 p90    8.681)  dev     8.090 ms  err 3.2e-03  setup    9.9 s
+[mem] r1-pytorch-compile-ro-bert-8-512-fp32 1296 146
+r1 [gsweep] pytorch compile-ro     bert_b8_s512     fp32 host    48.952 ms (p10   48.531 p90   49.310)  dev    47.674 ms  err 1.1e-06  setup    9.3 s
+[mem] r1-ort-opt-exh-bert-8-512-fp32 2092 146
+r1 [gsweep] fused ops {'EmbedLayerNormalization': 0, 'Attention': 0, 'MultiHeadAttention': 0, 'Gelu': 12, 'FastGelu': 0, 'BiasGelu': 0, 'GemmFastGelu': 0, 'LayerNormalization': 1, 'SimplifiedLayerNormalization': 0, 'SkipLayerNormalization': 24, 'SkipSimplifiedLayerNormalization': 0, 'RotaryEmbedding': 0, 'QOrderedAttention': 0, 'QOrderedGelu': 0, 'QOrderedLayerNormalization': 0, 'QOrderedMatMul': 0}
+r1 [gsweep] ort     opt-exh        bert_b8_s512     fp32 host    56.345 ms (p10   55.967 p90   56.559)  dev    55.334 ms  err 1.2e-06  setup   11.8 s
+[mem] r1-pytorch-compile-ro-bert-8-512-tf32 1278 146
+r1 [gsweep] pytorch compile-ro     bert_b8_s512     tf32 host    14.532 ms (p10   14.257 p90   14.772)  dev    13.488 ms  err 3.6e-04  setup    9.2 s
+[mem] r1-ort-opt-exh-bert-8-512-tf32 2092 146
+r1 [gsweep] ort     opt-exh        bert_b8_s512     tf32 host    16.716 ms (p10   16.675 p90   16.814)  dev    15.820 ms  err 3.5e-04  setup    0.7 s
+[mem] r1-pytorch-compile-ro-bert-8-512-fp16 1614 146
+r1 [gsweep] pytorch compile-ro     bert_b8_s512     fp16 host     6.295 ms (p10    6.242 p90    6.305)  dev     5.762 ms  err 2.3e-03  setup    9.8 s
+[mem] r1-ort-opt-exh-bert-8-512-fp16 2156 146
+r1 [gsweep] fused ops {'EmbedLayerNormalization': 0, 'Attention': 0, 'MultiHeadAttention': 0, 'Gelu': 12, 'FastGelu': 0, 'BiasGelu': 0, 'GemmFastGelu': 0, 'LayerNormalization': 1, 'SimplifiedLayerNormalization': 0, 'SkipLayerNormalization': 24, 'SkipSimplifiedLayerNormalization': 0, 'RotaryEmbedding': 0, 'QOrderedAttention': 0, 'QOrderedGelu': 0, 'QOrderedLayerNormalization': 0, 'QOrderedMatMul': 0}
+r1 [gsweep] ort     opt-exh        bert_b8_s512     fp16 host    10.060 ms (p10   10.046 p90   10.164)  dev     9.776 ms  err 3.6e-03  setup    9.6 s
+[mem] r1-jtrain-strict-k 5316 146
+r1 strict-k [model] resnet50_cifar_train_b32     median    28.650 ms/step  p10    28.053  p90    29.107
+r1 strict-k [model] gpt2_train_b8_s256           median   132.685 ms/step  p10   132.229  p90   133.229
+r1 strict-k [model] bert_train_b8_s128           median    52.958 ms/step  p10    52.879  p90    53.129
+[mem] r1-jtrain-strict-n 5388 146
+r1 strict-n [model] resnet50_cifar_train_b32     median    30.231 ms/step  p10    29.868  p90    30.960
+r1 strict-n [model] gpt2_train_b8_s256           median   105.018 ms/step  p10   104.651  p90   105.490
+r1 strict-n [model] bert_train_b8_s128           median    40.407 ms/step  p10    40.280  p90    40.640
+[mem] r1-jtrain-tf32 5390 146
+r1 tf32 [model] resnet50_cifar_train_b32     median    15.908 ms/step  p10    15.597  p90    16.648
+r1 tf32 [model] gpt2_train_b8_s256           median    34.711 ms/step  p10    34.472  p90    35.184
+r1 tf32 [model] bert_train_b8_s128           median    14.872 ms/step  p10    14.608  p90    14.994
+[mem] r1-ptrain-eager-resnet50_cifar_train_b32-fp32 3892 146
+r1 [gtrain] pytorch eager      resnet50_cifar_train_b32   fp32     32.41 ms/step (p10    32.37 p90    32.60)  loss0 2.4637  setup    1.7 s
+[mem] r1-ptrain-compile-ro-resnet50_cifar_train_b32-tf32 8518 146
+r1 [gtrain] pytorch compile-ro resnet50_cifar_train_b32   tf32     10.99 ms/step (p10    10.98 p90    11.00)  loss0 2.4647  setup   39.1 s
+[mem] r1-ptrain-compile-ma-bert_train_b8_s128-fp32 6054 146
+r1 [gtrain] pytorch compile-ma bert_train_b8_s128         fp32     38.01 ms/step (p10    37.66 p90    38.16)  loss0 1.0000  setup  321.2 s
+[mem] r1-ptrain-compile-ro-bert_train_b8_s128-tf32 2860 146
+r1 [gtrain] pytorch compile-ro bert_train_b8_s128         tf32     11.96 ms/step (p10    11.95 p90    11.97)  loss0 1.0000  setup   17.8 s
+[mem] r1-ptrain-compile-ma-gpt2_train_b8_s256-fp32 7708 146
+r1 [gtrain] pytorch compile-ma gpt2_train_b8_s256         fp32     99.54 ms/step (p10    99.42 p90   100.01)  loss0 10.9700  setup  426.3 s
+[mem] r1-ptrain-compile-ma-gpt2_train_b8_s256-tf32 4570 146
+r1 [gtrain] pytorch compile-ma gpt2_train_b8_s256         tf32     26.93 ms/step (p10    26.73 p90    27.51)  loss0 10.9698  setup  130.8 s
+[mem] r2-jitnn-strict-k-all 14394 146
+r2 strict-k [inference] jitnn resnet50_b1_fp32             median    2.393 ms  p10    2.230  p90    2.738       417.9 samples/s  (first call 4883 ms)
+r2 strict-k [inference] jitnn resnet50_b32_fp32            median   23.813 ms  p10   23.631  p90   23.910      1343.8 samples/s  (first call 3219 ms)
+r2 strict-k [inference] jitnn resnet50_b128_fp32           median   82.524 ms  p10   82.271  p90   82.814      1551.1 samples/s  (first call 2514 ms)
+r2 strict-k [inference] jitnn resnet50_b1_fp16h            median    2.357 ms  p10    2.316  p90    2.442       424.3 samples/s  (first call 482 ms)
+r2 strict-k [inference] jitnn resnet50_b32_fp16h           median   22.140 ms  p10   21.931  p90   22.482      1445.3 samples/s  (first call 415 ms)
+r2 strict-k [inference] jitnn resnet50_b128_fp16h          median   79.911 ms  p10   79.684  p90   80.154      1601.8 samples/s  (first call 884 ms)
+r2 strict-k [inference] jitnn bert_b1_s128_fp32            median    4.207 ms  p10    4.011  p90    4.392       237.7 samples/s  (first call 487 ms)
+r2 strict-k [inference] jitnn bert_b32_s128_fp32           median   57.543 ms  p10   57.506  p90   57.672       556.1 samples/s  (first call 1192 ms)
+r2 strict-k [inference] jitnn bert_b8_s512_fp32            median   63.132 ms  p10   62.961  p90   63.624       126.7 samples/s  (first call 257 ms)
+r2 strict-k [inference] jitnn bert_b1_s128_fp16            median    2.622 ms  p10    2.613  p90    2.657       381.4 samples/s  (first call 472 ms)
+r2 strict-k [inference] jitnn bert_b32_s128_fp16           median   18.141 ms  p10   18.087  p90   18.261      1763.9 samples/s  (first call 201 ms)
+r2 strict-k [inference] jitnn bert_b8_s512_fp16            median   23.640 ms  p10   23.546  p90   23.817       338.4 samples/s  (first call 166 ms)
+r2 strict-k [inference] jitnn bert_b1_s128_fp16h           median    2.695 ms  p10    2.681  p90    2.770       371.1 samples/s  (first call 812 ms)
+r2 strict-k [inference] jitnn bert_b32_s128_fp16h          median   16.329 ms  p10   16.304  p90   16.390      1959.6 samples/s  (first call 975 ms)
+r2 strict-k [inference] jitnn bert_b8_s512_fp16h           median   18.506 ms  p10   18.485  p90   18.629       432.3 samples/s  (first call 752 ms)
+[mem] r2-jitnn-strict-n-all 10692 146
+r2 strict-n [inference] jitnn resnet50_b1_fp32             median    2.377 ms  p10    2.197  p90    2.681       420.7 samples/s  (first call 4689 ms)
+r2 strict-n [inference] jitnn resnet50_b32_fp32            median   24.700 ms  p10   24.550  p90   24.909      1295.6 samples/s  (first call 1861 ms)
+r2 strict-n [inference] jitnn resnet50_b128_fp32           median   84.723 ms  p10   84.486  p90   85.057      1510.8 samples/s  (first call 2109 ms)
+r2 strict-n [inference] jitnn resnet50_b1_fp16h            median    1.195 ms  p10    1.127  p90    1.322       837.0 samples/s  (first call 901 ms)
+r2 strict-n [inference] jitnn resnet50_b32_fp16h           median    5.946 ms  p10    5.725  p90    6.149      5381.4 samples/s  (first call 230 ms)
+r2 strict-n [inference] jitnn resnet50_b128_fp16h          median   17.446 ms  p10   17.250  p90   17.750      7336.8 samples/s  (first call 290 ms)
+r2 strict-n [inference] jitnn bert_b1_s128_fp32            median    3.238 ms  p10    3.141  p90    3.350       308.8 samples/s  (first call 263 ms)
+r2 strict-n [inference] jitnn bert_b32_s128_fp32           median   48.090 ms  p10   47.922  p90   48.656       665.4 samples/s  (first call 193 ms)
+r2 strict-n [inference] jitnn bert_b8_s512_fp32            median   53.752 ms  p10   53.544  p90   54.178       148.8 samples/s  (first call 223 ms)
+r2 strict-n [inference] jitnn bert_b1_s128_fp16            median    1.579 ms  p10    1.568  p90    1.600       633.4 samples/s  (first call 283 ms)
+r2 strict-n [inference] jitnn bert_b32_s128_fp16           median   12.520 ms  p10   12.477  p90   12.650      2555.9 samples/s  (first call 267 ms)
+r2 strict-n [inference] jitnn bert_b8_s512_fp16            median   18.057 ms  p10   17.995  p90   18.211       443.0 samples/s  (first call 264 ms)
+r2 strict-n [inference] jitnn bert_b1_s128_fp16h           median    1.040 ms  p10    1.014  p90    1.121       962.0 samples/s  (first call 262 ms)
+r2 strict-n [inference] jitnn bert_b32_s128_fp16h          median    5.768 ms  p10    5.577  p90    5.830      5548.0 samples/s  (first call 610 ms)
+r2 strict-n [inference] jitnn bert_b8_s512_fp16h           median    6.174 ms  p10    6.149  p90    6.220      1295.7 samples/s  (first call 147 ms)
+[mem] r2-jitnn-tf32-all 8808 146
+r2 tf32 [inference] jitnn resnet50_b1_fp32             median    1.812 ms  p10    1.704  p90    2.045       551.7 samples/s  (first call 2208 ms)
+r2 tf32 [inference] jitnn resnet50_b32_fp32            median   10.044 ms  p10    9.870  p90   10.334      3186.0 samples/s  (first call 287 ms)
+r2 tf32 [inference] jitnn resnet50_b128_fp32           median   30.254 ms  p10   29.737  p90   30.559      4230.8 samples/s  (first call 521 ms)
+r2 tf32 [inference] jitnn resnet50_b1_fp16h            median    1.166 ms  p10    1.082  p90    1.238       857.3 samples/s  (first call 853 ms)
+r2 tf32 [inference] jitnn resnet50_b32_fp16h           median    5.702 ms  p10    5.444  p90    5.808      5612.1 samples/s  (first call 214 ms)
+r2 tf32 [inference] jitnn resnet50_b128_fp16h          median   17.417 ms  p10   17.129  p90   17.686      7349.0 samples/s  (first call 273 ms)
+r2 tf32 [inference] jitnn bert_b1_s128_fp32            median    1.666 ms  p10    1.606  p90    1.793       600.2 samples/s  (first call 737 ms)
+r2 tf32 [inference] jitnn bert_b32_s128_fp32           median   12.229 ms  p10   12.134  p90   12.343      2616.7 samples/s  (first call 211 ms)
+r2 tf32 [inference] jitnn bert_b8_s512_fp32            median   14.226 ms  p10   14.195  p90   14.332       562.4 samples/s  (first call 579 ms)
+r2 tf32 [inference] jitnn bert_b1_s128_fp16            median    1.472 ms  p10    1.467  p90    1.507       679.6 samples/s  (first call 289 ms)
+r2 tf32 [inference] jitnn bert_b32_s128_fp16           median   11.484 ms  p10   11.420  p90   11.607      2786.6 samples/s  (first call 313 ms)
+r2 tf32 [inference] jitnn bert_b8_s512_fp16            median   13.570 ms  p10   13.479  p90   13.592       589.5 samples/s  (first call 297 ms)
+r2 tf32 [inference] jitnn bert_b1_s128_fp16h           median    1.012 ms  p10    0.991  p90    1.062       988.2 samples/s  (first call 247 ms)
+r2 tf32 [inference] jitnn bert_b32_s128_fp16h          median    5.722 ms  p10    5.566  p90    5.812      5592.0 samples/s  (first call 567 ms)
+r2 tf32 [inference] jitnn bert_b8_s512_fp16h           median    6.159 ms  p10    6.121  p90    6.206      1298.8 samples/s  (first call 139 ms)
+[mem] r2-ort-exh-graph-resnet50-1-0-fp32 964 146
+r2 [gsweep] ort     exh-graph      resnet50_b1      fp32 host     3.344 ms (p10    3.335 p90    3.351)  dev     3.245 ms  err 3.7e-07  setup    0.4 s
+[mem] r2-pytorch-compile-ro-resnet50-1-0-fp32 10006 146
+r2 [gsweep] pytorch compile-ro     resnet50_b1      fp32 host     4.405 ms (p10    4.395 p90    4.416)  dev     4.237 ms  err 2.1e-07  setup    4.7 s
+[mem] r2-ort-exh-graph-resnet50-1-0-tf32 832 146
+r2 [gsweep] ort     exh-graph      resnet50_b1      tf32 host     1.191 ms (p10    1.183 p90    1.202)  dev     1.091 ms  err 1.2e-04  setup    0.4 s
+[mem] r2-pytorch-compile-ro-resnet50-1-0-tf32 10006 146
+r2 [gsweep] pytorch compile-ro     resnet50_b1      tf32 host     1.719 ms (p10    1.710 p90    1.732)  dev     1.543 ms  err 2.0e-04  setup    5.6 s
+[mem] r2-ort-exh-graph-resnet50-1-0-fp16 1010 146
+r2 [gsweep] ort     exh-graph      resnet50_b1      fp16 host     0.934 ms (p10    0.929 p90    0.944)  dev     0.875 ms  err 5.3e-04  setup    0.6 s
+[mem] r2-pytorch-compile-ro-resnet50-1-0-fp16 882 146
+r2 [gsweep] pytorch compile-ro     resnet50_b1      fp16 host     1.321 ms (p10    1.318 p90    1.333)  dev     1.116 ms  err 7.7e-04  setup    5.8 s
+[mem] r2-ort-exh-graph-resnet50-32-0-fp32 1810 146
+r2 [gsweep] ort     exh-graph      resnet50_b32     fp32 host    20.141 ms (p10   20.107 p90   20.537)  dev    18.785 ms  err 4.2e-07  setup    0.5 s
+[mem] r2-pytorch-compile-resnet50-32-0-fp32 3288 146
+r2 [gsweep] pytorch compile        resnet50_b32     fp32 host    20.468 ms (p10   19.976 p90   20.726)  dev    18.779 ms  err 2.1e-07  setup    6.1 s
+[mem] r2-ort-exh-graph-resnet50-32-0-tf32 1812 146
+r2 [gsweep] ort     exh-graph      resnet50_b32     tf32 host     9.817 ms (p10    9.751 p90    9.858)  dev     8.467 ms  err 3.5e-04  setup    0.5 s
+[mem] r2-pytorch-compile-ro-resnet50-32-0-tf32 9294 146
+r2 [gsweep] pytorch compile-ro     resnet50_b32     tf32 host     8.270 ms (p10    8.212 p90    8.314)  dev     6.836 ms  err 3.3e-04  setup    5.6 s
+[mem] r2-ort-exh-graph-resnet50-32-0-fp16 1442 146
+r2 [gsweep] ort     exh-graph      resnet50_b32     fp16 host     5.549 ms (p10    5.519 p90    5.560)  dev     4.873 ms  err 7.1e-04  setup    0.6 s
+[mem] r2-pytorch-compile-resnet50-32-0-fp16 1060 146
+r2 [gsweep] pytorch compile        resnet50_b32     fp16 host     4.410 ms (p10    4.383 p90    4.433)  dev     3.588 ms  err 7.6e-04  setup    4.9 s
+[mem] r2-ort-exh-graph-resnet50-128-0-fp32 7206 146
+r2 [gsweep] ort     exh-graph      resnet50_b128    fp32 host    79.052 ms (p10   78.677 p90   79.381)  dev    74.208 ms  err 7.1e-07  setup    0.7 s
+[mem] r2-pytorch-compile-resnet50-128-0-fp32 5332 146
+r2 [gsweep] pytorch compile        resnet50_b128    fp32 host    72.217 ms (p10   71.842 p90   72.605)  dev    67.037 ms  err 2.6e-07  setup    8.9 s
+[mem] r2-ort-exh-graph-resnet50-128-0-tf32 5164 146
+r2 [gsweep] ort     exh-graph      resnet50_b128    tf32 host    35.992 ms (p10   35.768 p90   36.323)  dev    30.467 ms  err 3.6e-04  setup    0.5 s
+[mem] r2-pytorch-compile-ro-resnet50-128-0-tf32 11838 146
+r2 [gsweep] pytorch compile-ro     resnet50_b128    tf32 host    30.944 ms (p10   30.533 p90   31.331)  dev    24.945 ms  err 3.5e-04  setup    6.0 s
+[mem] r2-ort-exh-graph-resnet50-128-0-fp16 3094 146
+r2 [gsweep] ort     exh-graph      resnet50_b128    fp16 host    20.640 ms (p10   20.364 p90   20.978)  dev    18.156 ms  err 8.5e-04  setup    0.7 s
+[mem] r2-pytorch-compile-resnet50-128-0-fp16 2042 146
+r2 [gsweep] pytorch compile        resnet50_b128    fp16 host    14.915 ms (p10   14.739 p90   15.098)  dev    11.878 ms  err 8.4e-04  setup    5.5 s
+[mem] r2-ort-opt-exh-bert-1-128-fp32 1586 146
+r2 [gsweep] ort     opt-exh        bert_b1_s128     fp32 host     3.437 ms (p10    3.429 p90    3.449)  dev     3.329 ms  err 5.7e-07  setup    0.7 s
+[mem] r2-pytorch-compile-ro-bert-1-128-fp32 1172 146
+r2 [gsweep] pytorch compile-ro     bert_b1_s128     fp32 host     3.018 ms (p10    3.010 p90    3.030)  dev     2.887 ms  err 6.3e-07  setup    3.8 s
+[mem] r2-ort-opt-exh-bert-1-128-tf32 1578 146
+r2 [gsweep] ort     opt-exh        bert_b1_s128     tf32 host     2.396 ms (p10    2.383 p90    2.416)  dev     2.287 ms  err 3.3e-04  setup    0.6 s
+[mem] r2-pytorch-compile-ro-bert-1-128-tf32 1172 146
+r2 [gsweep] pytorch compile-ro     bert_b1_s128     tf32 host     1.479 ms (p10    1.474 p90    1.488)  dev     1.360 ms  err 3.3e-04  setup    3.7 s
+[mem] r2-ort-opt-exh-bert-1-128-fp16 2160 146
+r2 [gsweep] ort     opt-exh        bert_b1_s128     fp16 host     2.291 ms (p10    2.267 p90    2.325)  dev     2.191 ms  err 2.6e-03  setup    0.7 s
+[mem] r2-pytorch-compile-bert-1-128-fp16 1614 146
+r2 [gsweep] pytorch compile        bert_b1_s128     fp16 host     1.190 ms (p10    1.185 p90    1.195)  dev     1.090 ms  err 2.3e-03  setup    3.6 s
+[mem] r2-ort-opt-exh-bert-32-128-fp32 2092 146
+r2 [gsweep] ort     opt-exh        bert_b32_s128    fp32 host    50.295 ms (p10   50.054 p90   50.528)  dev    49.364 ms  err 1.2e-06  setup    0.7 s
+[mem] r2-pytorch-compile-ro-bert-32-128-fp32 1278 146
+r2 [gsweep] pytorch compile-ro     bert_b32_s128    fp32 host    46.613 ms (p10   46.220 p90   47.067)  dev    45.113 ms  err 1.1e-06  setup    3.7 s
+[mem] r2-ort-opt-exh-bert-32-128-tf32 2090 146
+r2 [gsweep] ort     opt-exh        bert_b32_s128    tf32 host    14.188 ms (p10   14.013 p90   14.281)  dev    13.397 ms  err 3.7e-04  setup    0.6 s
+[mem] r2-pytorch-compile-bert-32-128-tf32 1278 146
+r2 [gsweep] pytorch compile        bert_b32_s128    tf32 host    11.051 ms (p10   10.971 p90   11.608)  dev    10.087 ms  err 9.0e-04  setup    3.6 s
+[mem] r2-ort-opt-exh-bert-32-128-fp16 2170 146
+r2 [gsweep] ort     opt-exh        bert_b32_s128    fp16 host     8.655 ms (p10    8.634 p90    8.747)  dev     8.171 ms  err 3.2e-03  setup    0.7 s
+[mem] r2-pytorch-compile-bert-32-128-fp16 1614 146
+r2 [gsweep] pytorch compile        bert_b32_s128    fp16 host     5.598 ms (p10    5.527 p90    5.696)  dev     5.117 ms  err 2.3e-03  setup    3.8 s
+[mem] r2-ort-opt-exh-bert-8-512-fp32 2096 146
+r2 [gsweep] ort     opt-exh        bert_b8_s512     fp32 host    56.532 ms (p10   56.145 p90   56.556)  dev    55.817 ms  err 1.2e-06  setup    0.7 s
+[mem] r2-pytorch-compile-ro-bert-8-512-fp32 1278 146
+r2 [gsweep] pytorch compile-ro     bert_b8_s512     fp32 host    49.512 ms (p10   49.095 p90   50.066)  dev    48.170 ms  err 1.1e-06  setup    3.7 s
+[mem] r2-ort-opt-exh-bert-8-512-tf32 2090 146
+r2 [gsweep] ort     opt-exh        bert_b8_s512     tf32 host    16.805 ms (p10   16.685 p90   16.889)  dev    15.996 ms  err 3.5e-04  setup    0.7 s
+[mem] r2-pytorch-compile-ro-bert-8-512-tf32 1278 146
+r2 [gsweep] pytorch compile-ro     bert_b8_s512     tf32 host    14.765 ms (p10   14.472 p90   15.133)  dev    13.520 ms  err 3.6e-04  setup    3.6 s
+[mem] r2-ort-opt-exh-bert-8-512-fp16 2154 146
+r2 [gsweep] ort     opt-exh        bert_b8_s512     fp16 host    10.171 ms (p10   10.157 p90   10.186)  dev     9.772 ms  err 3.6e-03  setup    0.7 s
+[mem] r2-pytorch-compile-ro-bert-8-512-fp16 1614 146
+r2 [gsweep] pytorch compile-ro     bert_b8_s512     fp16 host     6.180 ms (p10    6.136 p90    6.449)  dev     5.770 ms  err 2.3e-03  setup    3.7 s
+[mem] r2-jtrain-strict-k 5316 146
+r2 strict-k [model] resnet50_cifar_train_b32     median    28.537 ms/step  p10    28.009  p90    29.147
+r2 strict-k [model] gpt2_train_b8_s256           median   132.952 ms/step  p10   132.523  p90   133.583
+r2 strict-k [model] bert_train_b8_s128           median    52.947 ms/step  p10    52.710  p90    53.092
+[mem] r2-jtrain-strict-n 5388 146
+r2 strict-n [model] resnet50_cifar_train_b32     median    30.179 ms/step  p10    29.838  p90    31.037
+r2 strict-n [model] gpt2_train_b8_s256           median   105.131 ms/step  p10   104.887  p90   105.622
+r2 strict-n [model] bert_train_b8_s128           median    40.666 ms/step  p10    40.439  p90    40.784
+[mem] r2-jtrain-tf32 5390 146
+r2 tf32 [model] resnet50_cifar_train_b32     median    15.718 ms/step  p10    15.478  p90    16.382
+r2 tf32 [model] gpt2_train_b8_s256           median    34.870 ms/step  p10    34.603  p90    35.324
+r2 tf32 [model] bert_train_b8_s128           median    14.822 ms/step  p10    14.739  p90    15.190
+[mem] r2-ptrain-eager-resnet50_cifar_train_b32-fp32 3908 146
+r2 [gtrain] pytorch eager      resnet50_cifar_train_b32   fp32     31.54 ms/step (p10    31.48 p90    31.70)  loss0 2.4637  setup    1.7 s
+[mem] r2-ptrain-compile-ro-resnet50_cifar_train_b32-tf32 8518 146
+r2 [gtrain] pytorch compile-ro resnet50_cifar_train_b32   tf32     11.24 ms/step (p10    11.01 p90    11.28)  loss0 2.4647  setup    4.2 s
+[mem] r2-ptrain-compile-ma-bert_train_b8_s128-fp32 2786 146
+r2 [gtrain] pytorch compile-ma bert_train_b8_s128         fp32     38.39 ms/step (p10    38.10 p90    38.54)  loss0 1.0000  setup    2.1 s
+[mem] r2-ptrain-compile-ro-bert_train_b8_s128-tf32 2910 146
+r2 [gtrain] pytorch compile-ro bert_train_b8_s128         tf32     12.08 ms/step (p10    12.03 p90    12.20)  loss0 1.0000  setup    1.8 s
+[mem] r2-ptrain-compile-ma-gpt2_train_b8_s256-fp32 4200 146
+r2 [gtrain] pytorch compile-ma gpt2_train_b8_s256         fp32     99.18 ms/step (p10    98.90 p90    99.29)  loss0 10.9700  setup    2.2 s
+[mem] r2-ptrain-compile-ma-gpt2_train_b8_s256-tf32 4198 146
+r2 [gtrain] pytorch compile-ma gpt2_train_b8_s256         tf32     27.00 ms/step (p10    26.81 p90    27.16)  loss0 10.9698  setup    2.3 s
+[mem] r3-jitnn-strict-k-all 14394 146
+r3 strict-k [inference] jitnn resnet50_b1_fp32             median    2.372 ms  p10    2.204  p90    2.704       421.6 samples/s  (first call 4762 ms)
+r3 strict-k [inference] jitnn resnet50_b32_fp32            median   23.772 ms  p10   23.600  p90   23.903      1346.1 samples/s  (first call 3168 ms)
+r3 strict-k [inference] jitnn resnet50_b128_fp32           median   82.163 ms  p10   81.882  p90   82.562      1557.9 samples/s  (first call 2468 ms)
+r3 strict-k [inference] jitnn resnet50_b1_fp16h            median    2.339 ms  p10    2.286  p90    2.426       427.6 samples/s  (first call 464 ms)
+r3 strict-k [inference] jitnn resnet50_b32_fp16h           median   22.211 ms  p10   21.907  p90   22.425      1440.7 samples/s  (first call 407 ms)
+r3 strict-k [inference] jitnn resnet50_b128_fp16h          median   79.857 ms  p10   79.627  p90   80.052      1602.9 samples/s  (first call 864 ms)
+r3 strict-k [inference] jitnn bert_b1_s128_fp32            median    4.182 ms  p10    3.983  p90    4.358       239.1 samples/s  (first call 464 ms)
+r3 strict-k [inference] jitnn bert_b32_s128_fp32           median   57.470 ms  p10   57.425  p90   57.767       556.8 samples/s  (first call 1140 ms)
+r3 strict-k [inference] jitnn bert_b8_s512_fp32            median   62.925 ms  p10   62.888  p90   63.263       127.1 samples/s  (first call 246 ms)
+r3 strict-k [inference] jitnn bert_b1_s128_fp16            median    2.598 ms  p10    2.589  p90    2.627       384.9 samples/s  (first call 455 ms)
+r3 strict-k [inference] jitnn bert_b32_s128_fp16           median   18.063 ms  p10   18.005  p90   18.182      1771.6 samples/s  (first call 192 ms)
+r3 strict-k [inference] jitnn bert_b8_s512_fp16            median   23.557 ms  p10   23.521  p90   23.658       339.6 samples/s  (first call 158 ms)
+r3 strict-k [inference] jitnn bert_b1_s128_fp16h           median    2.679 ms  p10    2.665  p90    2.752       373.3 samples/s  (first call 766 ms)
+r3 strict-k [inference] jitnn bert_b32_s128_fp16h          median   16.275 ms  p10   16.257  p90   16.336      1966.3 samples/s  (first call 961 ms)
+r3 strict-k [inference] jitnn bert_b8_s512_fp16h           median   18.403 ms  p10   18.386  p90   18.426       434.7 samples/s  (first call 709 ms)
+[mem] r3-jitnn-strict-n-all 10692 146
+r3 strict-n [inference] jitnn resnet50_b1_fp32             median    2.373 ms  p10    2.201  p90    2.683       421.3 samples/s  (first call 4668 ms)
+r3 strict-n [inference] jitnn resnet50_b32_fp32            median   24.679 ms  p10   24.528  p90   24.920      1296.6 samples/s  (first call 1852 ms)
+r3 strict-n [inference] jitnn resnet50_b128_fp32           median   84.667 ms  p10   84.316  p90   84.897      1511.8 samples/s  (first call 2090 ms)
+r3 strict-n [inference] jitnn resnet50_b1_fp16h            median    1.222 ms  p10    1.131  p90    1.318       818.1 samples/s  (first call 884 ms)
+r3 strict-n [inference] jitnn resnet50_b32_fp16h           median    5.971 ms  p10    5.733  p90    6.088      5359.3 samples/s  (first call 227 ms)
+r3 strict-n [inference] jitnn resnet50_b128_fp16h          median   17.461 ms  p10   17.212  p90   17.793      7330.7 samples/s  (first call 286 ms)
+r3 strict-n [inference] jitnn bert_b1_s128_fp32            median    3.248 ms  p10    3.095  p90    3.385       307.9 samples/s  (first call 264 ms)
+r3 strict-n [inference] jitnn bert_b32_s128_fp32           median   48.103 ms  p10   47.927  p90   48.529       665.2 samples/s  (first call 192 ms)
+r3 strict-n [inference] jitnn bert_b8_s512_fp32            median   53.750 ms  p10   53.548  p90   53.808       148.8 samples/s  (first call 223 ms)
+r3 strict-n [inference] jitnn bert_b1_s128_fp16            median    1.566 ms  p10    1.559  p90    1.593       638.6 samples/s  (first call 284 ms)
+r3 strict-n [inference] jitnn bert_b32_s128_fp16           median   12.513 ms  p10   12.450  p90   12.577      2557.3 samples/s  (first call 259 ms)
+r3 strict-n [inference] jitnn bert_b8_s512_fp16            median   17.994 ms  p10   17.874  p90   18.172       444.6 samples/s  (first call 259 ms)
+r3 strict-n [inference] jitnn bert_b1_s128_fp16h           median    1.035 ms  p10    1.013  p90    1.067       966.5 samples/s  (first call 259 ms)
+r3 strict-n [inference] jitnn bert_b32_s128_fp16h          median    5.773 ms  p10    5.593  p90    5.839      5542.7 samples/s  (first call 624 ms)
+r3 strict-n [inference] jitnn bert_b8_s512_fp16h           median    6.161 ms  p10    6.110  p90    6.209      1298.6 samples/s  (first call 147 ms)
+[mem] r3-jitnn-tf32-all 8808 146
+r3 tf32 [inference] jitnn resnet50_b1_fp32             median    1.837 ms  p10    1.722  p90    2.067       544.5 samples/s  (first call 2174 ms)
+r3 tf32 [inference] jitnn resnet50_b32_fp32            median   10.076 ms  p10    9.884  p90   10.264      3175.9 samples/s  (first call 286 ms)
+r3 tf32 [inference] jitnn resnet50_b128_fp32           median   30.175 ms  p10   29.707  p90   30.452      4241.9 samples/s  (first call 518 ms)
+r3 tf32 [inference] jitnn resnet50_b1_fp16h            median    1.116 ms  p10    1.062  p90    1.171       895.7 samples/s  (first call 821 ms)
+r3 tf32 [inference] jitnn resnet50_b32_fp16h           median    5.654 ms  p10    5.588  p90    5.807      5659.9 samples/s  (first call 212 ms)
+r3 tf32 [inference] jitnn resnet50_b128_fp16h          median   17.358 ms  p10   17.133  p90   17.641      7374.3 samples/s  (first call 269 ms)
+r3 tf32 [inference] jitnn bert_b1_s128_fp32            median    1.665 ms  p10    1.610  p90    1.809       600.6 samples/s  (first call 743 ms)
+r3 tf32 [inference] jitnn bert_b32_s128_fp32           median   12.278 ms  p10   12.186  p90   12.397      2606.3 samples/s  (first call 208 ms)
+r3 tf32 [inference] jitnn bert_b8_s512_fp32            median   14.307 ms  p10   14.200  p90   14.421       559.2 samples/s  (first call 582 ms)
+r3 tf32 [inference] jitnn bert_b1_s128_fp16            median    1.468 ms  p10    1.464  p90    1.495       681.1 samples/s  (first call 296 ms)
+r3 tf32 [inference] jitnn bert_b32_s128_fp16           median   11.461 ms  p10   11.377  p90   11.565      2792.0 samples/s  (first call 311 ms)
+r3 tf32 [inference] jitnn bert_b8_s512_fp16            median   13.487 ms  p10   13.473  p90   13.604       593.2 samples/s  (first call 296 ms)
+r3 tf32 [inference] jitnn bert_b1_s128_fp16h           median    1.008 ms  p10    0.990  p90    1.058       991.7 samples/s  (first call 236 ms)
+r3 tf32 [inference] jitnn bert_b32_s128_fp16h          median    5.736 ms  p10    5.537  p90    5.774      5578.6 samples/s  (first call 557 ms)
+r3 tf32 [inference] jitnn bert_b8_s512_fp16h           median    6.138 ms  p10    6.088  p90    6.182      1303.3 samples/s  (first call 135 ms)
+[mem] r3-pytorch-compile-ro-resnet50-1-0-fp32 10006 146
+r3 [gsweep] pytorch compile-ro     resnet50_b1      fp32 host     4.412 ms (p10    4.405 p90    4.430)  dev     4.243 ms  err 2.1e-07  setup    4.8 s
+[mem] r3-ort-exh-graph-resnet50-1-0-fp32 962 146
+r3 [gsweep] ort     exh-graph      resnet50_b1      fp32 host     3.348 ms (p10    3.338 p90    3.357)  dev     3.246 ms  err 3.7e-07  setup    0.4 s
+[mem] r3-pytorch-compile-ro-resnet50-1-0-tf32 10006 146
+r3 [gsweep] pytorch compile-ro     resnet50_b1      tf32 host     1.759 ms (p10    1.749 p90    1.774)  dev     1.584 ms  err 2.0e-04  setup    5.7 s
+[mem] r3-ort-exh-graph-resnet50-1-0-tf32 960 146
+r3 [gsweep] ort     exh-graph      resnet50_b1      tf32 host     1.189 ms (p10    1.183 p90    1.199)  dev     1.089 ms  err 1.2e-04  setup    0.4 s
+[mem] r3-pytorch-compile-ro-resnet50-1-0-fp16 882 146
+r3 [gsweep] pytorch compile-ro     resnet50_b1      fp16 host     1.254 ms (p10    1.249 p90    1.266)  dev     1.111 ms  err 7.7e-04  setup    5.6 s
+[mem] r3-ort-exh-graph-resnet50-1-0-fp16 1010 146
+r3 [gsweep] ort     exh-graph      resnet50_b1      fp16 host     0.934 ms (p10    0.931 p90    0.945)  dev     0.876 ms  err 5.3e-04  setup    0.6 s
+[mem] r3-pytorch-compile-resnet50-32-0-fp32 3288 146
+r3 [gsweep] pytorch compile        resnet50_b32     fp32 host    20.461 ms (p10   20.264 p90   20.863)  dev    18.759 ms  err 2.1e-07  setup    6.2 s
+[mem] r3-ort-exh-graph-resnet50-32-0-fp32 1808 146
+r3 [gsweep] ort     exh-graph      resnet50_b32     fp32 host    20.174 ms (p10   20.010 p90   20.190)  dev    18.794 ms  err 4.2e-07  setup    0.5 s
+[mem] r3-pytorch-compile-ro-resnet50-32-0-tf32 9294 146
+r3 [gsweep] pytorch compile-ro     resnet50_b32     tf32 host     8.412 ms (p10    8.366 p90    8.455)  dev     6.923 ms  err 3.3e-04  setup    5.7 s
+[mem] r3-ort-exh-graph-resnet50-32-0-tf32 1810 146
+r3 [gsweep] ort     exh-graph      resnet50_b32     tf32 host     9.688 ms (p10    9.637 p90    9.738)  dev     8.437 ms  err 3.5e-04  setup    0.4 s
+[mem] r3-pytorch-compile-resnet50-32-0-fp16 1060 146
+r3 [gsweep] pytorch compile        resnet50_b32     fp16 host     4.339 ms (p10    4.318 p90    4.357)  dev     3.564 ms  err 7.6e-04  setup    4.7 s
+[mem] r3-ort-exh-graph-resnet50-32-0-fp16 1442 146
+r3 [gsweep] ort     exh-graph      resnet50_b32     fp16 host     5.566 ms (p10    5.534 p90    5.574)  dev     4.874 ms  err 7.1e-04  setup    0.6 s
+[mem] r3-pytorch-compile-resnet50-128-0-fp32 5332 146
+r3 [gsweep] pytorch compile        resnet50_b128    fp32 host    72.307 ms (p10   71.931 p90   72.605)  dev    66.778 ms  err 2.6e-07  setup    9.3 s
+[mem] r3-ort-exh-graph-resnet50-128-0-fp32 7206 146
+r3 [gsweep] ort     exh-graph      resnet50_b128    fp32 host    79.703 ms (p10   79.584 p90   79.961)  dev    74.514 ms  err 7.1e-07  setup    0.7 s
+[mem] r3-pytorch-compile-ro-resnet50-128-0-tf32 11838 146
+r3 [gsweep] pytorch compile-ro     resnet50_b128    tf32 host    30.445 ms (p10   30.178 p90   31.054)  dev    24.914 ms  err 3.5e-04  setup    5.8 s
+[mem] r3-ort-exh-graph-resnet50-128-0-tf32 5162 146
+r3 [gsweep] ort     exh-graph      resnet50_b128    tf32 host    36.009 ms (p10   35.748 p90   36.308)  dev    30.518 ms  err 3.6e-04  setup    0.5 s
+[mem] r3-pytorch-compile-resnet50-128-0-fp16 2042 146
+r3 [gsweep] pytorch compile        resnet50_b128    fp16 host    15.114 ms (p10   14.954 p90   15.358)  dev    12.014 ms  err 8.4e-04  setup    6.0 s
+[mem] r3-ort-exh-graph-resnet50-128-0-fp16 3094 146
+r3 [gsweep] ort     exh-graph      resnet50_b128    fp16 host    20.367 ms (p10   20.091 p90   20.684)  dev    18.126 ms  err 8.5e-04  setup    0.6 s
+[mem] r3-pytorch-compile-ro-bert-1-128-fp32 1172 146
+r3 [gsweep] pytorch compile-ro     bert_b1_s128     fp32 host     2.981 ms (p10    2.971 p90    2.993)  dev     2.858 ms  err 6.3e-07  setup    3.6 s
+[mem] r3-ort-opt-exh-bert-1-128-fp32 1580 146
+r3 [gsweep] ort     opt-exh        bert_b1_s128     fp32 host     3.427 ms (p10    3.420 p90    3.434)  dev     3.314 ms  err 5.7e-07  setup    0.7 s
+[mem] r3-pytorch-compile-ro-bert-1-128-tf32 1172 146
+r3 [gsweep] pytorch compile-ro     bert_b1_s128     tf32 host     1.460 ms (p10    1.454 p90    1.467)  dev     1.345 ms  err 3.3e-04  setup    3.6 s
+[mem] r3-ort-opt-exh-bert-1-128-tf32 2090 146
+r3 [gsweep] ort     opt-exh        bert_b1_s128     tf32 host     2.464 ms (p10    2.436 p90    2.495)  dev     2.346 ms  err 3.3e-04  setup    0.7 s
+[mem] r3-pytorch-compile-bert-1-128-fp16 1614 146
+r3 [gsweep] pytorch compile        bert_b1_s128     fp16 host     1.226 ms (p10    1.221 p90    1.231)  dev     1.117 ms  err 2.3e-03  setup    3.7 s
+[mem] r3-ort-opt-exh-bert-1-128-fp16 1902 146
+r3 [gsweep] ort     opt-exh        bert_b1_s128     fp16 host     2.339 ms (p10    2.319 p90    2.359)  dev     2.259 ms  err 2.6e-03  setup    0.7 s
+[mem] r3-pytorch-compile-ro-bert-32-128-fp32 1278 146
+r3 [gsweep] pytorch compile-ro     bert_b32_s128    fp32 host    46.470 ms (p10   46.012 p90   46.911)  dev    45.093 ms  err 1.1e-06  setup    3.6 s
+[mem] r3-ort-opt-exh-bert-32-128-fp32 2098 146
+r3 [gsweep] ort     opt-exh        bert_b32_s128    fp32 host    50.410 ms (p10   50.135 p90   50.592)  dev    49.393 ms  err 1.2e-06  setup    0.7 s
+[mem] r3-pytorch-compile-bert-32-128-tf32 1278 146
+r3 [gsweep] pytorch compile        bert_b32_s128    tf32 host    11.148 ms (p10   10.956 p90   11.759)  dev    10.136 ms  err 9.0e-04  setup    3.6 s
+[mem] r3-ort-opt-exh-bert-32-128-tf32 2092 146
+r3 [gsweep] ort     opt-exh        bert_b32_s128    tf32 host    14.257 ms (p10   14.189 p90   14.348)  dev    13.394 ms  err 3.7e-04  setup    0.7 s
+[mem] r3-pytorch-compile-bert-32-128-fp16 1614 146
+r3 [gsweep] pytorch compile        bert_b32_s128    fp16 host     5.622 ms (p10    5.558 p90    5.748)  dev     5.135 ms  err 2.3e-03  setup    3.7 s
+[mem] r3-ort-opt-exh-bert-32-128-fp16 2158 146
+r3 [gsweep] ort     opt-exh        bert_b32_s128    fp16 host     8.652 ms (p10    8.586 p90    8.688)  dev     8.159 ms  err 3.2e-03  setup    0.7 s
+[mem] r3-pytorch-compile-ro-bert-8-512-fp32 1278 146
+r3 [gsweep] pytorch compile-ro     bert_b8_s512     fp32 host    49.358 ms (p10   48.908 p90   49.727)  dev    48.143 ms  err 1.1e-06  setup    3.6 s
+[mem] r3-ort-opt-exh-bert-8-512-fp32 2124 146
+r3 [gsweep] ort     opt-exh        bert_b8_s512     fp32 host    56.434 ms (p10   56.219 p90   56.454)  dev    55.830 ms  err 1.2e-06  setup    0.7 s
+[mem] r3-pytorch-compile-ro-bert-8-512-tf32 1278 146
+r3 [gsweep] pytorch compile-ro     bert_b8_s512     tf32 host    14.949 ms (p10   14.682 p90   15.303)  dev    13.569 ms  err 3.6e-04  setup    3.9 s
+[mem] r3-ort-opt-exh-bert-8-512-tf32 2092 146
+r3 [gsweep] ort     opt-exh        bert_b8_s512     tf32 host    16.800 ms (p10   16.674 p90   16.872)  dev    15.913 ms  err 3.5e-04  setup    0.7 s
+[mem] r3-pytorch-compile-ro-bert-8-512-fp16 1614 146
+r3 [gsweep] pytorch compile-ro     bert_b8_s512     fp16 host     6.211 ms (p10    6.172 p90    6.319)  dev     5.763 ms  err 2.3e-03  setup    3.7 s
+[mem] r3-ort-opt-exh-bert-8-512-fp16 2154 146
+r3 [gsweep] ort     opt-exh        bert_b8_s512     fp16 host    10.084 ms (p10   10.076 p90   10.160)  dev     9.765 ms  err 3.6e-03  setup    0.7 s
+[mem] r3-jtrain-strict-k 5316 146
+r3 strict-k [model] resnet50_cifar_train_b32     median    28.873 ms/step  p10    28.108  p90    29.248
+r3 strict-k [model] gpt2_train_b8_s256           median   133.565 ms/step  p10   132.835  p90   134.249
+r3 strict-k [model] bert_train_b8_s128           median    53.002 ms/step  p10    52.894  p90    53.191
+[mem] r3-jtrain-strict-n 5388 146
+r3 strict-n [model] resnet50_cifar_train_b32     median    30.195 ms/step  p10    29.770  p90    30.800
+r3 strict-n [model] gpt2_train_b8_s256           median   105.157 ms/step  p10   104.687  p90   105.618
+r3 strict-n [model] bert_train_b8_s128           median    40.719 ms/step  p10    40.479  p90    40.914
+[mem] r3-jtrain-tf32 5390 146
+r3 tf32 [model] resnet50_cifar_train_b32     median    15.789 ms/step  p10    15.517  p90    16.513
+r3 tf32 [model] gpt2_train_b8_s256           median    34.958 ms/step  p10    34.719  p90    35.356
+r3 tf32 [model] bert_train_b8_s128           median    14.915 ms/step  p10    14.634  p90    15.053
+[mem] r3-ptrain-eager-resnet50_cifar_train_b32-fp32 2792 146
+r3 [gtrain] pytorch eager      resnet50_cifar_train_b32   fp32     31.85 ms/step (p10    31.77 p90    32.00)  loss0 2.4637  setup    1.7 s
+[mem] r3-ptrain-compile-ro-resnet50_cifar_train_b32-tf32 8518 146
+r3 [gtrain] pytorch compile-ro resnet50_cifar_train_b32   tf32     11.24 ms/step (p10    11.01 p90    11.32)  loss0 2.4647  setup    4.2 s
+[mem] r3-ptrain-compile-ma-bert_train_b8_s128-fp32 2786 146
+r3 [gtrain] pytorch compile-ma bert_train_b8_s128         fp32     38.25 ms/step (p10    38.04 p90    38.55)  loss0 1.0000  setup    2.0 s
+[mem] r3-ptrain-compile-ro-bert_train_b8_s128-tf32 2910 146
+r3 [gtrain] pytorch compile-ro bert_train_b8_s128         tf32     12.11 ms/step (p10    12.06 p90    12.23)  loss0 1.0000  setup    1.9 s
+[mem] r3-ptrain-compile-ma-gpt2_train_b8_s256-fp32 4200 146
+r3 [gtrain] pytorch compile-ma gpt2_train_b8_s256         fp32     99.26 ms/step (p10    99.01 p90    99.36)  loss0 10.9700  setup    2.2 s
+[mem] r3-ptrain-compile-ma-gpt2_train_b8_s256-tf32 4198 146
+r3 [gtrain] pytorch compile-ma gpt2_train_b8_s256         tf32     26.96 ms/step (p10    26.87 p90    27.44)  loss0 10.9698  setup    2.2 s

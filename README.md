@@ -7,7 +7,7 @@ neither is in the published results yet. The numbers and how they were taken are
 
 ## Latest results
 
-NVIDIA A100 80GB PCIe, 2026-12-05: jitNN (`main`, `0f58414`) on TornadoVM 8.2.0 against PyTorch
+NVIDIA A100 80GB PCIe, 2026-12-11: jitNN (`main`, `99b39c3`) on TornadoVM 8.3.0 against PyTorch
 2.14 (`torch.compile`) and ONNX Runtime 1.30 (CUDA provider). Milliseconds from host input to host
 output, median of three interleaved rounds; lower is better, fastest in bold. The last column is
 jitNN's speedup, the faster of the other two's time over jitNN's: above 1 means jitNN is faster.
@@ -16,44 +16,45 @@ jitNN's speedup, the faster of the other two's time over jitNN's: above 1 means 
 
 | Model | Batch | Precision | jitNN | PyTorch | ONNX Runtime | jitNN speedup vs best |
 |---|---|---|---|---|---|---|
-| ResNet-50 | 1 | FP32 | **2.74** | 4.45 | 3.35 | 1.22x |
-| ResNet-50 | 32 | FP32 | 24.39 | 20.18 | **20.13** | 0.83x |
-| ResNet-50 | 128 | FP32 | 84.27 | **72.02** | 79.03 | 0.85x |
-| ResNet-50 | 1 | TF32 | 2.05 | 1.79 | **1.19** | 0.58x |
-| ResNet-50 | 32 | TF32 | 10.31 | **8.37** | 9.76 | 0.81x |
-| ResNet-50 | 128 | TF32 | **30.39** | 30.65 | 35.72 | 1.01x |
-| ResNet-50 | 1 | FP16 | 1.18 | 1.22 | **0.94** | 0.80x |
-| ResNet-50 | 32 | FP16 | 5.86 | **4.31** | 5.53 | 0.74x |
-| ResNet-50 | 128 | FP16 | 17.54 | **14.47** | 20.26 | 0.82x |
-| BERT-base | 1 x 128 | FP32 | 3.58 | **3.00** | 3.44 | 0.84x |
-| BERT-base | 32 x 128 | FP32 | 48.45 | **46.36** | 50.10 | 0.96x |
-| BERT-base | 8 x 512 | FP32 | 54.84 | **49.35** | 56.47 | 0.90x |
-| BERT-base | 1 x 128 | TF32 | 1.84 | **1.48** | 2.61 | 0.80x |
-| BERT-base | 32 x 128 | TF32 | 12.56 | **11.03** | 14.27 | 0.88x |
-| BERT-base | 8 x 512 | TF32 | **14.50** | 14.74 | 16.75 | 1.02x |
-| BERT-base | 1 x 128 | FP16 | **1.14** | 1.23 | 2.31 | 1.08x |
-| BERT-base | 32 x 128 | FP16 | 5.83 | **5.71** | 8.68 | 0.98x |
-| BERT-base | 8 x 512 | FP16 | 6.24 | **6.11** | 10.15 | 0.98x |
+| ResNet-50 | 1 | FP32 | **2.38** | 4.41 | 3.35 | 1.41x |
+| ResNet-50 | 32 | FP32 | 23.81 | 20.46 | **20.14** | 0.85x |
+| ResNet-50 | 128 | FP32 | 82.52 | **72.22** | 79.05 | 0.88x |
+| ResNet-50 | 1 | TF32 | 1.84 | 1.76 | **1.19** | 0.65x |
+| ResNet-50 | 32 | TF32 | 10.08 | **8.27** | 9.69 | 0.82x |
+| ResNet-50 | 128 | TF32 | **30.25** | 30.45 | 35.99 | 1.01x |
+| ResNet-50 | 1 | FP16 | 1.17 | 1.25 | **0.93** | 0.80x |
+| ResNet-50 | 32 | FP16 | 5.70 | **4.34** | 5.55 | 0.76x |
+| ResNet-50 | 128 | FP16 | 17.42 | **14.91** | 20.37 | 0.86x |
+| BERT-base | 1 x 128 | FP32 | 3.25 | **2.98** | 3.43 | 0.92x |
+| BERT-base | 32 x 128 | FP32 | 48.09 | **46.47** | 50.30 | 0.97x |
+| BERT-base | 8 x 512 | FP32 | 53.75 | **49.36** | 56.43 | 0.92x |
+| BERT-base | 1 x 128 | TF32 | 1.67 | **1.48** | 2.40 | 0.89x |
+| BERT-base | 32 x 128 | TF32 | 12.28 | **11.05** | 14.19 | 0.90x |
+| BERT-base | 8 x 512 | TF32 | **14.31** | 14.77 | 16.80 | 1.03x |
+| BERT-base | 1 x 128 | FP16 | **1.01** | 1.23 | 2.30 | 1.22x |
+| BERT-base | 32 x 128 | FP16 | 5.74 | **5.60** | 8.65 | 0.98x |
+| BERT-base | 8 x 512 | FP16 | **6.16** | 6.21 | 10.08 | 1.01x |
 
 **Training**, milliseconds per step (forward, backward, optimiser), against PyTorch
 
 | Workload | Precision | jitNN | PyTorch | jitNN speedup vs PyTorch |
 |---|---|---|---|---|
-| ResNet-50, CIFAR-10, batch 32, SGD | FP32 | **31.98** | 33.13 | 1.04x |
-| ResNet-50, CIFAR-10, batch 32, SGD | TF32 | 17.03 | **11.29** | 0.66x |
-| BERT-base, batch 8 x 128, Adam | FP32 | 41.35 | **38.30** | 0.93x |
-| BERT-base, batch 8 x 128, Adam | TF32 | 15.45 | **12.06** | 0.78x |
-| GPT-2 (124M), batch 8 x 256, Adam | FP32 | 106.29 | **99.32** | 0.93x |
-| GPT-2 (124M), batch 8 x 256, Adam | TF32 | 36.10 | **26.93** | 0.75x |
+| ResNet-50, CIFAR-10, batch 32, SGD | FP32 | **28.65** | 31.85 | 1.11x |
+| ResNet-50, CIFAR-10, batch 32, SGD | TF32 | 15.79 | **11.24** | 0.71x |
+| BERT-base, batch 8 x 128, Adam | FP32 | 40.67 | **38.25** | 0.94x |
+| BERT-base, batch 8 x 128, Adam | TF32 | 14.87 | **12.08** | 0.81x |
+| GPT-2 (124M), batch 8 x 256, Adam | FP32 | 105.13 | **99.26** | 0.94x |
+| GPT-2 (124M), batch 8 x 256, Adam | TF32 | 34.87 | **26.96** | 0.77x |
 
 FP32 is strict (TF32 off everywhere); jitNN's FP32 rows are its faster of own kernels and
 `-Djitnn.native=auto`, TF32 rows add `-Djitnn.native.tf32=true`, FP16 rows run the whole model in
 half precision. ONNX Runtime runs BERT without CUDA graphs on this host (its build fails with them).
-Against the 2026-11-19 run (TornadoVM 8.1.0), TF32 moved most: BERT-base 8 x 512 from 0.72x to
-1.02x, ResNet-50 batch 128 from 0.95x to 1.01x; FP32 and FP16 are within run-to-run noise.
+Against the 2026-12-05 run (TornadoVM 8.2.0), batch 1 moved most: ResNet-50 FP32 from 1.22x to
+1.41x, BERT-base FP16 from 1.08x to 1.22x, BERT-base FP32 and TF32 from 0.84x and 0.80x to 0.92x
+and 0.89x; larger batches gained 1-3%, and training steps 1-10%.
 Setup, first-call times, peak memory and the raw data:
-[PERFORMANCE.md](PERFORMANCE.md#nvidia-a100-80gb-pcie-2026-12-05) and
-[results/a100/cuda-2026-12-05](results/a100/cuda-2026-12-05).
+[PERFORMANCE.md](PERFORMANCE.md#nvidia-a100-80gb-pcie-2026-12-11) and
+[results/a100/cuda-2026-12-11](results/a100/cuda-2026-12-11).
 
 ## Layout
 

@@ -8,9 +8,19 @@ time; [Known gaps](#known-gaps) closes.
 
 ## Summary
 
-From the A100 run of 2026-12-05 (TornadoVM 8.2.0), every framework in its fastest variant:
-
 Speedups are the faster baseline's time over jitNN's: above 1 means jitNN is faster.
+
+From the A100 run of 2026-12-11 (TornadoVM 8.3.0), every framework in its fastest variant:
+
+- **Inference.** jitNN is the fastest on five rows: ResNet-50 b1 FP32 (1.41x the best), ResNet-50
+  b128 TF32 (1.01x), BERT-base 8 x 512 TF32 (1.03x), BERT-base b1 FP16 (1.22x) and BERT-base
+  8 x 512 FP16 (1.01x), and level on BERT-base 32 x 128 FP16 (0.98x). On the other 12 rows it runs
+  at 0.65-0.97x the faster of PyTorch and ONNX Runtime: 0.76-0.97x on all but ResNet-50 b1 under
+  TF32 (0.65x).
+- **Training.** In FP32 jitNN runs at 0.94-1.11x PyTorch's speed; under TF32, 0.71-0.81x.
+- **First call and memory.** As in the 2026-11-19 run below.
+
+From the 2026-12-05 run (TornadoVM 8.2.0):
 
 - **Inference.** jitNN is the fastest on four rows: ResNet-50 b1 FP32 (1.22x the best), ResNet-50
   b128 TF32 (1.01x), BERT-base 8 x 512 TF32 (1.02x) and BERT-base b1 FP16 (1.08x), and level on
@@ -62,10 +72,64 @@ TF32 is still the widest gap, and it matters most: TF32 is PyTorch's default for
     runs without CUDA graphs.
   - TensorRT was not run: there is no build for this host.
 - **First call** is the time from loading the model to its first result in round 1, with every
-  cache empty. Later rounds are quoted in the text.
+  framework cache empty except TornadoVM's CUDA code cache, which keeps kernels compiled by earlier
+  runs on the same TornadoVM build. Later rounds are quoted in the text.
 - **Peak memory** is taken in round 1: the most device memory in use during the run, as
   `nvidia-smi` reports it every 100 ms, minus the memory in use before it. It includes each
   framework's CUDA context and allocator cache.
+
+### NVIDIA A100 80GB PCIe, 2026-12-11
+
+The same machine, frameworks and method as the [2026-12-05 run](#nvidia-a100-80gb-pcie-2026-12-05)
+below; jitNN is `main` of that day (`99b39c3`) on TornadoVM 8.3.0. The raw data is in
+[results/a100/cuda-2026-12-11](results/a100/cuda-2026-12-11).
+
+**Inference.** Milliseconds host to host; in brackets the first call (seconds), in braces the peak
+GPU memory (MB). Fastest in bold. The last column is jitNN's speedup, the faster of PyTorch and
+ONNX Runtime's time over jitNN's: above 1 means jitNN is faster.
+
+| Workload | Precision | jitNN | PyTorch | ONNX Runtime | jitNN speedup vs best |
+|---|---|---|---|---|---|
+| ResNet-50 b1 | FP32 | **2.38** [4.9] {1242} | 4.41 [12.7] {9900} | 3.35 [6.1] {814} | 1.41x |
+| ResNet-50 b32 | FP32 | 23.81 [5.8] {3392} | 20.46 [1017.1] {6520} | **20.14** [6.4] {1662} | 0.85x |
+| ResNet-50 b128 | FP32 | 82.52 [6.2] {10016} | **72.22** [1033.6] {8018} | 79.05 [6.4] {7060} | 0.88x |
+| ResNet-50 b1 | TF32 | 1.84 [2.2] {1432} | 1.76 [12.3] {9860} | **1.19** [0.4] {814} | 0.65x |
+| ResNet-50 b32 | TF32 | 10.08 [2.0] {3206} | **8.27** [13.7] {9246} | 9.69 [0.4] {1668} | 0.82x |
+| ResNet-50 b128 | TF32 | **30.25** [2.3] {8744} | 30.45 [14.1] {11692} | 35.99 [0.5] {5014} | 1.01x |
+| ResNet-50 b1 | FP16 | 1.17 [2.3] {1314} | 1.25 [14.3] {776} | **0.93** [6.3] {864} | 0.80x |
+| ResNet-50 b32 | FP16 | 5.70 [2.6] {4166} | **4.34** [79.1] {3988} | 5.55 [6.6] {1294} | 0.76x |
+| ResNet-50 b128 | FP16 | 17.42 [3.1] {12432} | **14.91** [81.7] {5216} | 20.37 [6.6] {2948} | 0.86x |
+| BERT-base b1 x 128 | FP32 | 3.25 [1.6] {940} | **2.98** [8.9] {1066} | 3.43 [11.8] {1442} | 0.92x |
+| BERT-base b32 x 128 | FP32 | 48.09 [1.6] {1068} | **46.47** [9.5] {1240} | 50.30 [11.7] {1944} | 0.97x |
+| BERT-base b8 x 512 | FP32 | 53.75 [1.7] {1070} | **49.36** [9.3] {1150} | 56.43 [11.8] {1946} | 0.92x |
+| BERT-base b1 x 128 | TF32 | 1.67 [2.1] {948} | **1.48** [8.8] {1026} | 2.40 [0.7] {1432} | 0.89x |
+| BERT-base b32 x 128 | TF32 | 12.28 [2.3] {1404} | **11.05** [41.4] {1246} | 14.19 [0.7] {1946} | 0.90x |
+| BERT-base b8 x 512 | TF32 | **14.31** [2.2] {1406} | 14.77 [9.2] {1132} | 16.80 [0.7] {1946} | 1.03x |
+| BERT-base b1 x 128 | FP16 | **1.01** [1.9] {1506} | 1.23 [23.2] {1488} | 2.30 [10.2] {1758} | 1.22x |
+| BERT-base b32 x 128 | FP16 | 5.74 [2.3] {1698} | **5.60** [24.8] {1510} | 8.65 [9.9] {2008} | 0.98x |
+| BERT-base b8 x 512 | FP16 | **6.16** [2.3] {1702} | 6.21 [9.8] {1468} | 10.08 [9.6] {2010} | 1.01x |
+
+**Training.** Milliseconds per step, against PyTorch eager or compiled as marked per row.
+
+| Workload | Precision | jitNN | PyTorch | jitNN speedup vs PyTorch |
+|---|---|---|---|---|
+| ResNet-50, CIFAR-10, batch 32, SGD | FP32 | **28.65** | 31.85 (eager) | 1.11x |
+| ResNet-50, CIFAR-10, batch 32, SGD | TF32 | 15.79 | **11.24** (compiled) | 0.71x |
+| BERT-base, batch 8 x 128, Adam | FP32 | 40.67 | **38.25** (compiled) | 0.94x |
+| BERT-base, batch 8 x 128, Adam | TF32 | 14.87 | **12.08** (compiled) | 0.81x |
+| GPT-2 (124M), batch 8 x 256, Adam | FP32 | 105.13 | **99.26** (compiled) | 0.94x |
+| GPT-2 (124M), batch 8 x 256, Adam | TF32 | 34.87 | **26.96** (compiled) | 0.77x |
+
+**Against 2026-12-05.**
+
+- **Batch 1** gained on every row: ResNet-50 FP32 2.74 to 2.38 ms (1.22x to 1.41x), TF32 2.05 to
+  1.84 ms (0.58x to 0.65x); BERT-base FP32 3.58 to 3.25 ms (0.84x to 0.92x), TF32 1.84 to 1.67 ms
+  (0.80x to 0.89x), FP16 1.14 to 1.01 ms (1.08x to 1.22x). Run on the same jitNN code, TornadoVM
+  8.3.0 alone makes batch 1 1.07-1.16x faster than 8.2.0: less host time per call.
+- **Larger batches** gained 1-3%; BERT-base 8 x 512 FP16 is now the fastest of the three (1.01x).
+- **Training** steps are 1-10% shorter. ResNet-50 FP32 is now 1.11x PyTorch eager (28.65 against
+  31.85 ms); TF32 rows run at 0.71-0.81x, from 0.66-0.78x.
+- **Memory** is unchanged, except ResNet-50 b128 TF32 (8.7 GB, from 9.0 GB).
 
 ### NVIDIA A100 80GB PCIe, 2026-12-05
 
