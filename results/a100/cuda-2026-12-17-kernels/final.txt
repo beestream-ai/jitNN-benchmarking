@@ -1,0 +1,99 @@
+r1 [inference] jitnn resnet50_b1_fp32             median    2.458 ms  p10    2.270  p90    2.771       406.8 samples/s  (first call 4956 ms)
+r1 [traffic] resnet50_b1_fp32                131 kernels    0 library calls      260.7 MB
+r1 [inference] jitnn resnet50_b32_fp32            median   23.756 ms  p10   23.566  p90   23.867      1347.0 samples/s  (first call 3296 ms)
+r1 [traffic] resnet50_b32_fp32               112 kernels    0 library calls     5176.6 MB
+r1 [inference] jitnn resnet50_b128_fp32           median   81.553 ms  p10   81.271  p90   81.913      1569.5 samples/s  (first call 2538 ms)
+r1 [traffic] resnet50_b128_fp32              112 kernels    0 library calls    20399.9 MB
+r1 [inference] jitnn resnet50_b1_fp16h            median    2.382 ms  p10    2.333  p90    2.450       419.9 samples/s  (first call 462 ms)
+r1 [traffic] resnet50_b1_fp16h               135 kernels    0 library calls      257.5 MB
+r1 [inference] jitnn resnet50_b32_fp16h           median   22.229 ms  p10   22.090  p90   22.352      1439.6 samples/s  (first call 423 ms)
+r1 [traffic] resnet50_b32_fp16h              115 kernels    0 library calls     5201.6 MB
+r1 [inference] jitnn resnet50_b128_fp16h          median   78.946 ms  p10   78.698  p90   79.234      1621.4 samples/s  (first call 880 ms)
+r1 [traffic] resnet50_b128_fp16h             115 kernels    0 library calls    20512.2 MB
+r1 [inference] jitnn bert_b1_s128_fp32            median    4.204 ms  p10    3.996  p90    4.364       237.9 samples/s  (first call 506 ms)
+r1 [traffic] bert_b1_s128_fp32               136 kernels    0 library calls      580.0 MB
+r1 [inference] jitnn bert_b32_s128_fp32           median   57.021 ms  p10   56.850  p90   57.210       561.2 samples/s  (first call 1190 ms)
+r1 [traffic] bert_b32_s128_fp32              112 kernels    0 library calls     5032.3 MB
+r1 [inference] jitnn bert_b8_s512_fp32            median   62.255 ms  p10   62.231  p90   62.593       128.5 samples/s  (first call 253 ms)
+r1 [traffic] bert_b8_s512_fp32               112 kernels    0 library calls     5034.7 MB
+r1 [inference] jitnn bert_b1_s128_fp16            median    2.624 ms  p10    2.615  p90    2.652       381.0 samples/s  (first call 461 ms)
+r1 [traffic] bert_b1_s128_fp16               160 kernels    0 library calls      410.1 MB
+r1 [inference] jitnn bert_b32_s128_fp16           median   17.919 ms  p10   17.903  p90   18.082      1785.8 samples/s  (first call 200 ms)
+r1 [traffic] bert_b32_s128_fp16              160 kernels    0 library calls     4862.4 MB
+r1 [inference] jitnn bert_b8_s512_fp16            median   23.327 ms  p10   23.294  p90   23.435       342.9 samples/s  (first call 167 ms)
+r1 [traffic] bert_b8_s512_fp16               160 kernels    0 library calls     4864.8 MB
+r1 [inference] jitnn bert_b1_s128_fp16h           median    2.717 ms  p10    2.701  p90    2.806       368.0 samples/s  (first call 814 ms)
+r1 [traffic] bert_b1_s128_fp16h              237 kernels    0 library calls      332.3 MB
+r1 [inference] jitnn bert_b32_s128_fp16h          median   16.290 ms  p10   16.272  p90   16.360      1964.4 samples/s  (first call 922 ms)
+r1 [traffic] bert_b32_s128_fp16h             189 kernels    0 library calls     2340.6 MB
+r1 [inference] jitnn bert_b8_s512_fp16h           median   18.480 ms  p10   18.465  p90   18.510       432.9 samples/s  (first call 733 ms)
+r1 [traffic] bert_b8_s512_fp16h              189 kernels    0 library calls     2346.5 MB
+r1 [model] resnet50_cifar_train_b32     median    28.586 ms/step  p10    28.081  p90    29.114
+r1 [model] gpt2_train_b8_s256           median   133.595 ms/step  p10   132.913  p90   133.970
+r1 [model] bert_train_b8_s128           median    52.948 ms/step  p10    52.684  p90    53.206
+r2 [inference] jitnn resnet50_b1_fp32             median    2.397 ms  p10    2.204  p90    2.697       417.1 samples/s  (first call 4783 ms)
+r2 [traffic] resnet50_b1_fp32                131 kernels    0 library calls      260.7 MB
+r2 [inference] jitnn resnet50_b32_fp32            median   23.580 ms  p10   23.395  p90   23.694      1357.1 samples/s  (first call 3172 ms)
+r2 [traffic] resnet50_b32_fp32               112 kernels    0 library calls     5176.6 MB
+r2 [inference] jitnn resnet50_b128_fp32           median   82.379 ms  p10   82.072  p90   82.655      1553.8 samples/s  (first call 2463 ms)
+r2 [traffic] resnet50_b128_fp32              112 kernels    0 library calls    20399.9 MB
+r2 [inference] jitnn resnet50_b1_fp16h            median    2.333 ms  p10    2.294  p90    2.427       428.6 samples/s  (first call 433 ms)
+r2 [traffic] resnet50_b1_fp16h               135 kernels    0 library calls      257.5 MB
+r2 [inference] jitnn resnet50_b32_fp16h           median   22.052 ms  p10   21.849  p90   22.312      1451.1 samples/s  (first call 380 ms)
+r2 [traffic] resnet50_b32_fp16h              115 kernels    0 library calls     5201.6 MB
+r2 [inference] jitnn resnet50_b128_fp16h          median   80.185 ms  p10   79.718  p90   80.413      1596.3 samples/s  (first call 815 ms)
+r2 [traffic] resnet50_b128_fp16h             115 kernels    0 library calls    20512.2 MB
+r2 [inference] jitnn bert_b1_s128_fp32            median    4.192 ms  p10    3.964  p90    4.313       238.6 samples/s  (first call 483 ms)
+r2 [traffic] bert_b1_s128_fp32               136 kernels    0 library calls      580.0 MB
+r2 [inference] jitnn bert_b32_s128_fp32           median   57.405 ms  p10   57.352  p90   57.663       557.4 samples/s  (first call 1125 ms)
+r2 [traffic] bert_b32_s128_fp32              112 kernels    0 library calls     5032.3 MB
+r2 [inference] jitnn bert_b8_s512_fp32            median   63.072 ms  p10   62.808  p90   63.563       126.8 samples/s  (first call 246 ms)
+r2 [traffic] bert_b8_s512_fp32               112 kernels    0 library calls     5034.7 MB
+r2 [inference] jitnn bert_b1_s128_fp16            median    2.588 ms  p10    2.578  p90    2.619       386.5 samples/s  (first call 437 ms)
+r2 [traffic] bert_b1_s128_fp16               160 kernels    0 library calls      410.1 MB
+r2 [inference] jitnn bert_b32_s128_fp16           median   18.026 ms  p10   17.941  p90   18.157      1775.2 samples/s  (first call 189 ms)
+r2 [traffic] bert_b32_s128_fp16              160 kernels    0 library calls     4862.4 MB
+r2 [inference] jitnn bert_b8_s512_fp16            median   23.614 ms  p10   23.452  p90   23.681       338.8 samples/s  (first call 155 ms)
+r2 [traffic] bert_b8_s512_fp16               160 kernels    0 library calls     4864.8 MB
+r2 [inference] jitnn bert_b1_s128_fp16h           median    2.694 ms  p10    2.680  p90    2.762       371.2 samples/s  (first call 772 ms)
+r2 [traffic] bert_b1_s128_fp16h              237 kernels    0 library calls      332.3 MB
+r2 [inference] jitnn bert_b32_s128_fp16h          median   16.276 ms  p10   16.252  p90   16.332      1966.0 samples/s  (first call 924 ms)
+r2 [traffic] bert_b32_s128_fp16h             189 kernels    0 library calls     2340.6 MB
+r2 [inference] jitnn bert_b8_s512_fp16h           median   18.396 ms  p10   18.377  p90   18.542       434.9 samples/s  (first call 685 ms)
+r2 [traffic] bert_b8_s512_fp16h              189 kernels    0 library calls     2346.5 MB
+r2 [model] resnet50_cifar_train_b32     median    28.607 ms/step  p10    27.972  p90    29.043
+r2 [model] gpt2_train_b8_s256           median   135.399 ms/step  p10   134.978  p90   135.841
+r2 [model] bert_train_b8_s128           median    53.799 ms/step  p10    53.549  p90    54.176
+r3 [inference] jitnn resnet50_b1_fp32             median    2.410 ms  p10    2.209  p90    2.703       415.0 samples/s  (first call 4794 ms)
+r3 [traffic] resnet50_b1_fp32                131 kernels    0 library calls      260.7 MB
+r3 [inference] jitnn resnet50_b32_fp32            median   23.698 ms  p10   23.528  p90   23.863      1350.3 samples/s  (first call 3143 ms)
+r3 [traffic] resnet50_b32_fp32               112 kernels    0 library calls     5176.6 MB
+r3 [inference] jitnn resnet50_b128_fp32           median   83.249 ms  p10   83.065  p90   83.734      1537.6 samples/s  (first call 2427 ms)
+r3 [traffic] resnet50_b128_fp32              112 kernels    0 library calls    20399.9 MB
+r3 [inference] jitnn resnet50_b1_fp16h            median    2.326 ms  p10    2.270  p90    2.413       429.9 samples/s  (first call 439 ms)
+r3 [traffic] resnet50_b1_fp16h               135 kernels    0 library calls      257.5 MB
+r3 [inference] jitnn resnet50_b32_fp16h           median   22.382 ms  p10   22.103  p90   22.620      1429.7 samples/s  (first call 397 ms)
+r3 [traffic] resnet50_b32_fp16h              115 kernels    0 library calls     5201.6 MB
+r3 [inference] jitnn resnet50_b128_fp16h          median   80.896 ms  p10   80.461  p90   81.246      1582.3 samples/s  (first call 824 ms)
+r3 [traffic] resnet50_b128_fp16h             115 kernels    0 library calls    20512.2 MB
+r3 [inference] jitnn bert_b1_s128_fp32            median    4.160 ms  p10    3.955  p90    4.325       240.4 samples/s  (first call 485 ms)
+r3 [traffic] bert_b1_s128_fp32               136 kernels    0 library calls      580.0 MB
+r3 [inference] jitnn bert_b32_s128_fp32           median   58.020 ms  p10   57.975  p90   58.694       551.5 samples/s  (first call 1143 ms)
+r3 [traffic] bert_b32_s128_fp32              112 kernels    0 library calls     5032.3 MB
+r3 [inference] jitnn bert_b8_s512_fp32            median   63.864 ms  p10   63.537  p90   64.435       125.3 samples/s  (first call 244 ms)
+r3 [traffic] bert_b8_s512_fp32               112 kernels    0 library calls     5034.7 MB
+r3 [inference] jitnn bert_b1_s128_fp16            median    2.595 ms  p10    2.589  p90    2.621       385.3 samples/s  (first call 442 ms)
+r3 [traffic] bert_b1_s128_fp16               160 kernels    0 library calls      410.1 MB
+r3 [inference] jitnn bert_b32_s128_fp16           median   18.156 ms  p10   18.081  p90   18.395      1762.5 samples/s  (first call 191 ms)
+r3 [traffic] bert_b32_s128_fp16              160 kernels    0 library calls     4862.4 MB
+r3 [inference] jitnn bert_b8_s512_fp16            median   23.830 ms  p10   23.757  p90   23.934       335.7 samples/s  (first call 157 ms)
+r3 [traffic] bert_b8_s512_fp16               160 kernels    0 library calls     4864.8 MB
+r3 [inference] jitnn bert_b1_s128_fp16h           median    2.693 ms  p10    2.674  p90    2.756       371.3 samples/s  (first call 774 ms)
+r3 [traffic] bert_b1_s128_fp16h              237 kernels    0 library calls      332.3 MB
+r3 [inference] jitnn bert_b32_s128_fp16h          median   16.476 ms  p10   16.399  p90   16.617      1942.3 samples/s  (first call 903 ms)
+r3 [traffic] bert_b32_s128_fp16h             189 kernels    0 library calls     2340.6 MB
+r3 [inference] jitnn bert_b8_s512_fp16h           median   18.573 ms  p10   18.537  p90   18.635       430.7 samples/s  (first call 697 ms)
+r3 [traffic] bert_b8_s512_fp16h              189 kernels    0 library calls     2346.5 MB
+r3 [model] resnet50_cifar_train_b32     median    28.634 ms/step  p10    28.091  p90    29.164
+r3 [model] gpt2_train_b8_s256           median   136.757 ms/step  p10   136.421  p90   137.464
+r3 [model] bert_train_b8_s128           median    54.346 ms/step  p10    53.957  p90    54.635
